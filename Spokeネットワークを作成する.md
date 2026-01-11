@@ -73,6 +73,29 @@ Azure Portalで「仮想マシン」を検索し、「作成」を押下する
 自動的にBastionがデプロイされ、接続される
 <img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/b57e2bf7-ae31-495b-9558-2b56dd1976a2" />
 
+問題点
+既定の設定では、仮想マシンから既定のブラウザにアクセスすことができてしまうため、セキュリティ上は脆弱である
+<img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/54884688-b80f-486f-a994-6fb53770d069" />
+
+Hub環境との接続
+作製したSpoke環境の仮想ネットワークを開き、「ピアリング」→「追加」を押下する
+<img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/de79cd1e-036a-46a6-ad25-9dce658cbca1" />
+
+リモート仮想ネットワークの概要を以下の通り入力する
+| 項目 | 入力方法 |
+| -- | -- |
+| ピアリング リンクの名前 | ピアリング名<br>例：peer-hub-prod-toSpoke1-01 |
+| サブスクリプション | 相手先(Hub環境)のサブスクリプション |
+| 仮想ネットワーク | 相手先(Hub環境)の仮想ネットワーク名 |
+
+
+サブネットのプライベート化
+作製したSpoke環境の仮想ネットワークを開き、VMが配置されたサブネットを押下する
+<img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/3318b321-5870-4acf-bb8c-d93c2a92e38b" />
+
+プライベート サブネットを有効にする にチェックを入れて保存する
+<img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/d302710f-9daf-4c0c-8d65-7dc2f0830b3b" />
+
 
 
 
