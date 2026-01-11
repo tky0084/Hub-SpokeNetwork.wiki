@@ -88,6 +88,13 @@ Hub環境との接続
 | サブスクリプション | 相手先(Hub環境)のサブスクリプション |
 | 仮想ネットワーク | 相手先(Hub環境)の仮想ネットワーク名 |
 
+リモート仮想ネットワーク ピアリングの設定を以下の通りとする
+| 項目 | 入力方法 |
+| -- | -- |
+| 'vnet-hub-prod-network-01' に 'vnet-Spoke1-prod-network-01' へのアクセスを許可する | 〇 |
+| 'vnet-Spoke1-prod-network-01' からのトラフィック転送の受信を 'vnet-hub-prod-network-01' に許可する' | 〇 |
+| 'vnet-hub-prod-network-01' 内のゲートウェイまたはルート サーバーに 'vnet-Spoke1-prod-network-01' へのトラフィックの転送を許可する | × |
+| 'vnet-Spoke1-prod-network-01' のリモート ゲートウェイまたはルート サーバーを使用するために 'vnet-hub-prod-network-01' を有効にする | × |
 
 サブネットのプライベート化
 作製したSpoke環境の仮想ネットワークを開き、VMが配置されたサブネットを押下する
