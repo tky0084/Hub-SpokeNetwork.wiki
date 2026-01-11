@@ -46,7 +46,8 @@ Azure Portalから、「仮想ネットワーク」を検索し、作成を押�
 <img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/5a7f87d9-8ca9-40b1-8b81-3e5bb1dde679" />
 
 先ほど作成したリソースグループを指定し、任意の仮想ネットワーク名と、リソースグループと同じリージョンを選択する<br>
-<img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/17bbebdc-4514-4a4b-9007-563716163a91" /><br><br>
+<img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/89958c9f-172d-4453-a1ed-3809ac4100f9" />
+><br><br>
 
 IPアドレスタブにて、作成する仮想ネットワークのIP範囲を設定する<br>
 <img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/e9c60389-cab2-4722-82d0-1a032efa7414" /><br><br>
