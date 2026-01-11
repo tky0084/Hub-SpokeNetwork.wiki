@@ -60,6 +60,24 @@ IPアドレスタブにて、作成する仮想ネットワークのIP範囲を�
 デプロイが完了すると、このような画面が出てきます<br>
 <img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/c257275a-5b0a-42ba-8e20-36783b06d7cd" /><br><br>
 
+作製したリソース一覧を開く
+Azure Portalの左上のハンバーガーメニューから、リソースグループを押下する
+<img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/226f8999-97a4-44b9-a5d6-adc3e3b92eb9" />
+
+作製したリソースグループが存在するサブスクリプションをフィルターする
+<img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/444d72ca-64c7-46f8-ada7-cb868f291f68" />
+
+作製したリソースグループが一覧表示されます。
+※　「NetworkWatcherRG」はサブスクリプション内に仮想ネットワークが作成されると、必ず自動で作成されます。
+<img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/13ceb4c8-c4a5-40dc-a210-0a21eef0167e" />
+
+Hubのリソースグループに作成されたリソースです。
+<img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/cdd477ec-13d7-4670-bfc9-5f6d531dd212" />
+
+Spokeのリソースグループに作成されたリソースです。
+<img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/1eed163d-20ba-4c4a-8837-ff97a6a9bb74" />
+
+
 
 
 
