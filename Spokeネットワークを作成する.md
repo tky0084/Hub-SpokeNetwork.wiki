@@ -1,13 +1,22 @@
-***
 Spokeネットワーク作成<br>
+
+<details><summary>詳細を見る</summary><div>
+
 ## Spoke環境用のリソースグループの作成<br>
 Azure Portalから「リソース グループ」と検索し、「作成」を押下する<br>
 <img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/0df90f7d-fd46-4b96-b001-b76bd2fbdab0" /><br><br>
 
 サブスクリプション名、リソースグループ名、作成するリージョンを入力して、作成する<br>
-<img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/5d1a16a0-b7e0-43a3-a563-2afa3b9edb3c" /><br><br>
+<img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/5d1a16a0-b7e0-43a3-a563-2afa3b9edb3c" /><br>
+
+</div></details>
+
+<br>
 
 ## 仮想ネットワークの作製
+
+<details><summary>詳細を見る</summary><div>
+
 Azure Portalから、「仮想ネットワーク」を検索し、作成を押下する
 <img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/5a7f87d9-8ca9-40b1-8b81-3e5bb1dde679" />
 
@@ -24,9 +33,16 @@ IPアドレスタブにて、作成する仮想ネットワークのIP範囲を�
 <img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/b88ec8b8-2e56-4269-b617-9ed063771794" /><br><br>
 
 デプロイが完了すると、このような画面が出てきます<br>
-<img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/c257275a-5b0a-42ba-8e20-36783b06d7cd" /><br><br>
+<img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/c257275a-5b0a-42ba-8e20-36783b06d7cd" /><br>
+
+</div></details>
+
+<br>
 
 ## 仮想マシンの作製
+
+<details><summary>詳細を見る</summary><div>
+
 Azure Portalで「仮想マシン」を検索し、「作成」を押下する
 <img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/d1d7ce42-8310-48c8-b181-f128d66a7a0b" />
 
@@ -61,8 +77,6 @@ Azure Portalで「仮想マシン」を検索し、「作成」を押下する
 確認及び作成で、作成を押下する<br>
 <img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/0c22164b-3b8f-46b4-a3f7-62b69f7e212d" /><br><br>
 
-***
-
 仮想マシンにBastionを使用してログイン
 作製した仮想マシンをAzure Portalで開き、接続→Bastonを押下する
 <img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/1281a975-e2dd-4f0c-8a85-d08db0c23839" />
@@ -73,11 +87,18 @@ Azure Portalで「仮想マシン」を検索し、「作成」を押下する
 自動的にBastionがデプロイされ、接続される<br>
 <img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/b57e2bf7-ae31-495b-9558-2b56dd1976a2" /><br><br>
 
-問題点<br>
-既定の設定では、仮想マシンから既定のブラウザにアクセスすことができてしまうため、セキュリティ上は脆弱である<br>
-<img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/54884688-b80f-486f-a994-6fb53770d069" /><br><br>
+既定の設定では、仮想マシンから既定のブラウザにアクセスできる。セキュリティ上は脆弱である<br>
+<img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/54884688-b80f-486f-a994-6fb53770d069" /><br>
 
-Hub環境との接続
+</div></details>
+
+<br>
+
+
+## Hub環境との接続
+
+<details><summary>詳細を見る</summary><div>
+
 作製したSpoke環境の仮想ネットワークを開き、「ピアリング」→「追加」を押下する
 <img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/de79cd1e-036a-46a6-ad25-9dce658cbca1" /><br><br>
 
@@ -136,7 +157,12 @@ Azure Portalでルート テーブルを検索し、作成を押下する
 
 <br>
 
+</div></details>
+
 ルートの作製
+
+<details><summary>詳細を見る</summary><div>
+
 作製したルートテーブルにて、「設定」→「ルート」より、「追加」を押下し、以下の通り作成する
 ※　ネクストホップをHub環境のAzureFirewallに指定します
 | 項目 | 入力方法 |
@@ -154,7 +180,12 @@ Spoke環境のサブネットにルートテーブルを関連付け
 この状態でVM内からブラウザでGoogleを開こうとすると、接続できなくなる<br>
 <img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/26adc189-aae0-4301-b22c-99584c72f670" /><br><br>
 
-AzureFirewallの穴あけ
+</div></details>
+
+## AzureFirewallの穴あけ
+
+<details><summary>詳細を見る</summary><div>
+
 Azure Portalで、「Firewalls」と検索する<br>
 <img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/0f936461-19f8-4d38-86f8-7c54221b95bb" /><br><br>
 
@@ -172,18 +203,9 @@ Azure Portalで、「Firewalls」と検索する<br>
 <img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/ad214327-4103-4602-b6b3-7c9e3b10af75" /><br><br>
 
 ルールが作成されたことを確認する。
-<img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/d3a2d3ae-b72f-43f5-bc26-a656fd7dfb92" />
+<img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/d3a2d3ae-b72f-43f5-bc26-a656fd7dfb92" /><br><br>
 
 再度VMからgoogle.comをブラウザで開けることを確認する
 <img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/e7e4fcc7-b5f4-41f5-ac62-65d1e509709d" />
 
-
-***
-
-サブネットのプライベート化<br>
-作製したSpoke環境の仮想ネットワークを開き、VMが配置されたサブネットを押下する<br>
-<img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/3318b321-5870-4acf-bb8c-d93c2a92e38b" /><br><br>
-
-プライベート サブネットを有効にする にチェックを入れて保存する
-<img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/d302710f-9daf-4c0c-8d65-7dc2f0830b3b" />
-
+</div></details>
