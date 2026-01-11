@@ -159,7 +159,7 @@ Azure Portalでルート テーブルを検索し、作成を押下する
 
 </div></details>
 
-ルートの作製
+## Azure Firewallを経由するルートテーブルの作製
 
 <details><summary>詳細を見る</summary><div>
 
