@@ -46,6 +46,21 @@ Azure Portalで「仮想マシン」を検索し、「作成」を押下する
 パスワード | 管理者アカウントのパスワード
 パブリック受信ポート | なし
 
+<img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/ff6ec0c9-1363-42e8-aec9-22ae8346abd2" /><br><br>
+
+
+<br>
+ネットワークタブにて、下記の通り入力する<br>
+項目 | 入力方法
+-- | --
+仮想ネットワーク | Spokeの仮想ネットワーク
+サブネット | Spokeの仮想ネットワーク内の作成するサブネット名
+パブリック IP | 任意の仮想マシン名
+NIC ネットワーク セキュリティ グループ | Basic
+パブリック受信ポート | なし
+
+<img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/a4b6905c-2fab-4523-bb41-64c914579c50" /><br><br>
+
 作製したリソース一覧を開く
 Azure Portalの左上のハンバーガーメニューから、リソースグループを押下する
 <img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/226f8999-97a4-44b9-a5d6-adc3e3b92eb9" />
