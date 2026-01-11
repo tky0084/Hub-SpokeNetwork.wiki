@@ -165,6 +165,12 @@ Azure Portalで、「Firewalls」と検索する<br>
 規則コレクションの情報と、許可する宛先のルールを入力して追加する<br>
 <img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/ad214327-4103-4602-b6b3-7c9e3b10af75" /><br><br>
 
+ルールが作成されたことを確認する。
+<img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/d3a2d3ae-b72f-43f5-bc26-a656fd7dfb92" />
+
+再度VMからgoogle.comをブラウザで開けることを確認する
+<img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/e7e4fcc7-b5f4-41f5-ac62-65d1e509709d" />
+
 
 ***
 
