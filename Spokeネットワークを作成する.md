@@ -63,6 +63,19 @@ Azure Portalで「仮想マシン」を検索し、「作成」を押下する
 
 ***
 
+仮想マシンにBastionを使用してログイン
+作製した仮想マシンをAzure Portalで開き、接続→Bastonを押下する
+<img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/1281a975-e2dd-4f0c-8a85-d08db0c23839" />
+
+作成時に入力したユーザ名とパスワードを入力して、接続する
+<img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/e0640044-79cc-4331-806d-c34023b17f5c" />
+
+自動的にBastionがデプロイされ、接続される
+<img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/b57e2bf7-ae31-495b-9558-2b56dd1976a2" />
+
+
+
+
 ## 作製したリソース一覧を開く
 Azure Portalの左上のハンバーガーメニューから、リソースグループを押下する
 <img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/226f8999-97a4-44b9-a5d6-adc3e3b92eb9" />
