@@ -27,6 +27,25 @@ IPアドレスタブにて、作成する仮想ネットワークのIP範囲を�
 デプロイが完了すると、このような画面が出てきます<br>
 <img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/c257275a-5b0a-42ba-8e20-36783b06d7cd" /><br><br>
 
+仮想マシンの作製
+Azure Portalで「仮想マシン」を検索し、「作成」を押下する
+<img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/d1d7ce42-8310-48c8-b181-f128d66a7a0b" />
+
+基本タブにて、次の通りに入力する
+項目 | 入力方法
+-- | --
+サブスクリプション | Spoke環境のリソースグループがあるサブスクリプション
+リソース グループ | Spokeの仮想ネットワークがあるリソースグループ
+仮想マシン名 | 任意の仮想マシン名
+リージョン | (Asia Pacific) Japan East
+可用性オプション | インフラストラクチャ冗長は必要ありません
+セキュリティの種類 | Standard
+イメージ | Windows Server 2025 Datacenter: Azure Edition - x64 Gen2
+サイズ | デフォルト
+ユーザー名 | 仮想マシンの管理者アカウント名
+パスワード | 管理者アカウントのパスワード
+パブリック受信ポート | なし
+
 作製したリソース一覧を開く
 Azure Portalの左上のハンバーガーメニューから、リソースグループを押下する
 <img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/226f8999-97a4-44b9-a5d6-adc3e3b92eb9" />
