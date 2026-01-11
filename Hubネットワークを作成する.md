@@ -1,1 +1,43 @@
-test
+Hub環境用のリソースグループの作成
+Azure Portalから「リソース グループ」と検索し、「作成」を押下する
+<img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/0df90f7d-fd46-4b96-b001-b76bd2fbdab0" />
+
+サブスクリプション名、リソースグループ名、作成するリージョンを入力して、作成する
+<img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/74c2206a-fd2f-4fa3-a590-f3e4d640bc5f" />
+
+
+
+仮想ネットワークの作製
+Azure Portalから、「仮想ネットワーク」を検索し、作成を押下する
+<img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/5a7f87d9-8ca9-40b1-8b81-3e5bb1dde679" />
+
+先ほど作成したリソースグループを指定し、任意の仮想ネットワーク名と、リソースグループと同じリージョンを選択する
+<img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/49c91a8d-ca8b-48d0-b700-542b55c01314" />
+
+セキュリティタブにて、「Azure Firewall を有効にする」にチェックを入れる
+<img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/9c3fcea1-b77c-4d57-812a-3939bcff5cdd" />
+
+AzureFirewallポリシーを作成するため、新規作成を押下し、名前を付けてOKを押下する
+<img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/18a0dc38-f73b-414b-8821-eefa2bfa4a52" />
+
+IPアドレスタブにて、作成する仮想ネットワークのIP範囲を設定する
+<img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/5b6a4592-d886-4e22-9817-9340ff07b17d" />
+
+レビューと作成タブにて、内容に問題なければ「作成」を押下する
+<img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/5886b1d1-ba1e-4c6f-9d30-e4b8675ad1b8" />
+
+このように、デプロイ進行中の画面が作成される。\n
+※　AzureFirewallはデプロイに時間がかかるため、別タブでAzure Portalを開いて作業をするといいでしょう。
+<img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/2b63d43d-d2dd-443a-9595-b3fadd2b8acd" />
+
+
+
+
+
+
+AzureFirewallの配置
+
+
+
+
+
