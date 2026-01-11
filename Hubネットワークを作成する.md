@@ -5,6 +5,7 @@ Azure Portalから「リソース グループ」と検索し、「作成」を�
 サブスクリプション名、リソースグループ名、作成するリージョンを入力して、作成する<br>
 <img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/74c2206a-fd2f-4fa3-a590-f3e4d640bc5f" /><br><br>
 
+***
 ## 仮想ネットワークの作製<br>
 Azure Portalから、「仮想ネットワーク」を検索し、作成を押下する<br>
 <img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/5a7f87d9-8ca9-40b1-8b81-3e5bb1dde679" /><br><br>
@@ -23,38 +24,40 @@ IPアドレスタブにて、作成する仮想ネットワークのIP範囲を�
 
 
 ***
-サブネットの整理<br>
-※　仮想ネットワークの作製時も設定できる内容です。
-作製した仮想ネットワークを検索し、「設定」→「サブネット」を押下する
-<img width="961" height="516" alt="image" src="https://github.com/user-attachments/assets/1234041d-0f1b-41e0-935a-0b617143e32d" />
+## サブネットの整理
+※　仮想ネットワークの作製時も設定できる内容です。<br>
+作製した仮想ネットワークを検索し、「設定」→「サブネット」を押下する<br>
+<img width="961" height="516" alt="image" src="https://github.com/user-attachments/assets/1234041d-0f1b-41e0-935a-0b617143e32d" /><br><br>
 
-既存の「default」サブネットを削除する
-<img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/c2762577-0a1d-4e9a-b5ef-301cdabcc558" />
+既存の「default」サブネットを削除する<br>
+<img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/c2762577-0a1d-4e9a-b5ef-301cdabcc558" /><br><br>
 
 ここから必要なサブネットを作成していきます
-<img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/859cf6ab-1cb4-4fcb-a8c1-60672fbf5a3a" />
+<img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/859cf6ab-1cb4-4fcb-a8c1-60672fbf5a3a" /><br><br>
 
 ***
 ### AzureFirewallのデプロイ
 #### AzureFirewallSubnetの作製
-サブネットメニューから、「サブネット」を押下する
-<img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/4e6cbdd6-ad71-4cfb-a314-5ca8c985e013" />
+サブネットメニューから、「サブネット」を押下する<br>
+<img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/4e6cbdd6-ad71-4cfb-a314-5ca8c985e013" /><br><br>
 
-サブネットの目的を、「AzureFirewall」にセットして追加する
-※　自動的にサブネット名「AzureFirewallSubnet」と、サイズ「/26」がセットされます
-<img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/eb17d070-8a09-447c-8b76-d6517deb37a5" />
+サブネットの目的を、「AzureFirewall」にセットして追加する<br>
+※　自動的にサブネット名「AzureFirewallSubnet」と、サイズ「/26」がセットされます<br>
+<img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/eb17d070-8a09-447c-8b76-d6517deb37a5" /><br><br>
 
-作製されたことを確認する
-<img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/8869b352-4bcf-4dde-80f8-6e1cbc4ebca2" />
+作製されたことを確認する<br>
+<img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/8869b352-4bcf-4dde-80f8-6e1cbc4ebca2" /><br><br>
 
+***
 #### AzureFireallのデプロイ
-Azure Portalで、「Firewalls」と検索する
-<img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/0f936461-19f8-4d38-86f8-7c54221b95bb" />
+Azure Portalで、「Firewalls」と検索する<br>
+<img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/0f936461-19f8-4d38-86f8-7c54221b95bb" /><br><br>
 
-「Azure Firewall」であることを確認して、作成を押下する
-<img width="962" height="516" alt="image" src="https://github.com/user-attachments/assets/60e98a5a-5823-4a05-91f6-7d8ec5f0e2e2" />
+「Azure Firewall」であることを確認して、作成を押下する<br>
+<img width="962" height="516" alt="image" src="https://github.com/user-attachments/assets/60e98a5a-5823-4a05-91f6-7d8ec5f0e2e2" /><br><br>
 
 基本タブにて、次のように入力する
+
 | 項目 | 入力方法 |
 |:---------|:---------|
 | サブスクリプション | Hubのリソースグループが存在するサブスクリプション |
@@ -71,7 +74,5 @@ Azure Portalで、「Firewalls」と検索する
 
 <img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/183a3e39-f58d-4820-8527-bbc744331689" /><br><br>
 
-確認及び作成で作成する
-<img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/a6c45ea3-aadc-4cf8-b78a-c31ae059002a" />
-
-
+確認及び作成で作成する<br>
+<img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/a6c45ea3-aadc-4cf8-b78a-c31ae059002a" /><br><br>
