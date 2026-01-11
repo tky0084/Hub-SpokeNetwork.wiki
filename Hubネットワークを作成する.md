@@ -57,6 +57,20 @@ Azure Portalで、「Firewalls」と検索する
 基本タブにて、次のように入力する
 | 項目 | 入力方法 |
 |:---------|:---------|
-| マグロ | ヒラメ |
-<img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/183a3e39-f58d-4820-8527-bbc744331689" />
+| サブスクリプション | Hubのリソースグループが存在するサブスクリプション |
+| リソース グループ | Hubのネットワークが存在するリソースグループ |
+| 名前 | Azure Firewallの名前 |
+| リージョン | 仮想ネットワークと同じリージョン |
+| 可用性ゾーン | なし |
+| ファイアウォール SKU | StandardかPremium |
+| Firewall policy | 「Add new」で新規作成し、ポリシー名とAzureFirewallと同じSKUを選択する |
+| 仮想ネットワークの選択 | 既存のものを使用 |
+| 仮想ネットワーク | Hubのネットワーク |
+| パブリック IP アドレス | 新規作成し、パブリックIPアドレス名を入力する|
+| Firewall Management NIC | チェックを外す |
+<img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/183a3e39-f58d-4820-8527-bbc744331689" /><br><br>
+
+確認及び作成で作成する
+<img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/a6c45ea3-aadc-4cf8-b78a-c31ae059002a" />
+
 
