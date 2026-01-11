@@ -12,8 +12,7 @@ Azure Portalから、「仮想ネットワーク」を検索し、作成を押�
 <img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/5a7f87d9-8ca9-40b1-8b81-3e5bb1dde679" />
 
 先ほど作成したリソースグループを指定し、任意の仮想ネットワーク名と、リソースグループと同じリージョンを選択する<br>
-<img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/89958c9f-172d-4453-a1ed-3809ac4100f9" />
-><br><br>
+<img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/89958c9f-172d-4453-a1ed-3809ac4100f9" /><br><br>
 
 IPアドレスタブにて、作成する仮想ネットワークのIP範囲を設定する<br>
 <img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/e9c60389-cab2-4722-82d0-1a032efa7414" /><br><br>
@@ -27,7 +26,7 @@ IPアドレスタブにて、作成する仮想ネットワークのIP範囲を�
 デプロイが完了すると、このような画面が出てきます<br>
 <img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/c257275a-5b0a-42ba-8e20-36783b06d7cd" /><br><br>
 
-仮想マシンの作製
+## 仮想マシンの作製
 Azure Portalで「仮想マシン」を検索し、「作成」を押下する
 <img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/d1d7ce42-8310-48c8-b181-f128d66a7a0b" />
 
@@ -48,8 +47,6 @@ Azure Portalで「仮想マシン」を検索し、「作成」を押下する
 
 <img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/ff6ec0c9-1363-42e8-aec9-22ae8346abd2" /><br><br>
 
-
-<br>
 ネットワークタブにて、下記の通り入力する
 | 項目 | 入力方法 |
 | -- | -- |
@@ -66,7 +63,7 @@ Azure Portalで「仮想マシン」を検索し、「作成」を押下する
 
 ***
 
-作製したリソース一覧を開く
+## 作製したリソース一覧を開く
 Azure Portalの左上のハンバーガーメニューから、リソースグループを押下する
 <img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/226f8999-97a4-44b9-a5d6-adc3e3b92eb9" />
 
