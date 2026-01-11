@@ -11,6 +11,9 @@ Azure Portalから「リソース グループ」と検索し、「作成」を�
 
 ***
 ## 仮想ネットワークの作製<br>
+
+<details><summary>詳細を見る</summary><div>
+
 Azure Portalから、「仮想ネットワーク」を検索し、作成を押下する<br>
 <img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/5a7f87d9-8ca9-40b1-8b81-3e5bb1dde679" /><br><br>
 
@@ -26,10 +29,14 @@ IPアドレスタブにて、作成する仮想ネットワークのIP範囲を�
 デプロイが完了すると、このような画面が出てきます<br>
 <img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/d238edf9-85b1-4496-b052-c45790cbd73b" /><br><br>
 
+</div></details>
 
 ***
 ## サブネットの整理
 ※　仮想ネットワークの作製時も設定できる内容です。<br>
+
+<details><summary>詳細を見る</summary><div>
+
 作製した仮想ネットワークを検索し、「設定」→「サブネット」を押下する<br>
 <img width="961" height="516" alt="image" src="https://github.com/user-attachments/assets/1234041d-0f1b-41e0-935a-0b617143e32d" /><br><br>
 
@@ -39,9 +46,14 @@ IPアドレスタブにて、作成する仮想ネットワークのIP範囲を�
 ここから必要なサブネットを作成していきます
 <img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/859cf6ab-1cb4-4fcb-a8c1-60672fbf5a3a" /><br><br>
 
+</div></details>
+
 ***
-### AzureFirewallのデプロイ
-#### AzureFirewallSubnetの作製
+## AzureFirewallのデプロイ
+### AzureFirewallSubnetの作製
+
+<details><summary>詳細を見る</summary><div>
+
 サブネットメニューから、「サブネット」を押下する<br>
 <img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/4e6cbdd6-ad71-4cfb-a314-5ca8c985e013" /><br><br>
 
@@ -52,8 +64,13 @@ IPアドレスタブにて、作成する仮想ネットワークのIP範囲を�
 作製されたことを確認する<br>
 <img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/8869b352-4bcf-4dde-80f8-6e1cbc4ebca2" /><br><br>
 
+</div></details>
+
 ***
-#### AzureFireallのデプロイ
+### AzureFireallのデプロイ
+
+<details><summary>詳細を見る</summary><div>
+
 Azure Portalで、「Firewalls」と検索する<br>
 <img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/0f936461-19f8-4d38-86f8-7c54221b95bb" /><br><br>
 
@@ -79,4 +96,6 @@ Azure Portalで、「Firewalls」と検索する<br>
 <img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/183a3e39-f58d-4820-8527-bbc744331689" /><br><br>
 
 確認及び作成で作成する<br>
-<img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/a6c45ea3-aadc-4cf8-b78a-c31ae059002a" /><br><br>
+<img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/a6c45ea3-aadc-4cf8-b78a-c31ae059002a" />
+
+</div></details>
