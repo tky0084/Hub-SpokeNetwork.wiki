@@ -120,7 +120,7 @@ Azure Portalでルート テーブルを検索し、作成を押下する
 <img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/b5d31e1d-2aa5-484d-8671-a9cd55e81329" />
 
 以下の通り入力して作成する
-項目 | 入力方法 |
+| 項目 | 入力方法 |
 | -- | -- |
 | サブスクリプション | Spoke環境のリソースグループのあるサブスクリプション |
 | リソース グループ | Spokeの仮想ネットワークのあるリソースグループ |
@@ -129,6 +129,45 @@ Azure Portalでルート テーブルを検索し、作成を押下する
 | リージョン | 仮想ネットワークと同じリージョン |
 
 <br>
+
+ルートの作製
+作製したルートテーブルにて、「設定」→「ルート」より、「追加」を押下し、以下の通り作成する
+※　ネクストホップをHub環境のAzureFirewallに指定します
+| 項目 | 入力方法 |
+| -- | -- |
+| ルート名 | default |
+| 宛先の種類 | IP アドレス |
+| ネクスト ホップの種類 | 仮想アプライアンス |
+| Propagate gateway routes | No |
+| ネクスト ホップ アドレス | Azure FirewallのプライベートIPアドレス |
+
+Spoke環境のサブネットにルートテーブルを関連付け
+作製したルートテーブルにて、「設定」→「サブネット」より、「関連付け」を押下し、Spoke環境のVMがあるサブネットを選択してOKする<br>
+<img width="961" height="516" alt="image" src="https://github.com/user-attachments/assets/fe82944b-e74a-414b-acdf-6b80054b4ba4" /><br><br>
+
+この状態でVM内からブラウザでGoogleを開こうとすると、接続できなくなる<br>
+<img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/26adc189-aae0-4301-b22c-99584c72f670" /><br><br>
+
+AzureFirewallの穴あけ
+Azure Portalで、「Firewalls」と検索する<br>
+<img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/0f936461-19f8-4d38-86f8-7c54221b95bb" /><br><br>
+
+「Azure Firewal」から、Hub環境のAzure Firewallを選択する<br>
+<img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/2fb96b2c-d18a-493b-9502-450e8e8b6c35" /><br><br>
+
+「Firewall Policy」から、AzureFirewallポリシーを押下する<br>
+※　ここにルールが設定されます<br>
+<img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/e4574b5b-1a63-4e16-bdb0-13bedf0798f0" /><br><br>
+
+「Rule」→「アプリケーション規則」→「規則コレクションの作製」を押下する
+<img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/cb86d325-48d5-4376-af12-566007bee758" /><br><br>
+
+規則コレクションの情報と、許可する宛先のルールを入力して追加する<br>
+<img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/ad214327-4103-4602-b6b3-7c9e3b10af75" /><br><br>
+
+
+***
+
 サブネットのプライベート化<br>
 作製したSpoke環境の仮想ネットワークを開き、VMが配置されたサブネットを押下する<br>
 <img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/3318b321-5870-4acf-bb8c-d93c2a92e38b" /><br><br>
