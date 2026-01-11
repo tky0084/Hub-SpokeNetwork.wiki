@@ -114,6 +114,20 @@ Hub環境との接続
 | 'vnet-Spoke1-prod-network-01' 内のゲートウェイまたはルート サーバーに 'vnet-hub-prod-network-01' へのトラフィックの転送を許可する | × |
 | 'vnet-hub-prod-network-01' のリモート ゲートウェイまたはルート サーバーを使用するために 'vnet-Spoke1-prod-network-01' を有効にする | × |
 
+### ルーティングの設定
+rootテーブルの作製
+Azure Portalでルート テーブルを検索し、作成を押下する
+<img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/b5d31e1d-2aa5-484d-8671-a9cd55e81329" />
+
+以下の通り入力して作成する
+項目 | 入力方法 |
+| -- | -- |
+| サブスクリプション | Spoke環境のリソースグループのあるサブスクリプション |
+| リソース グループ | Spokeの仮想ネットワークのあるリソースグループ |
+| Name | ルートテーブル名 |
+| Propagate gateway routes | No |
+| リージョン | 仮想ネットワークと同じリージョン |
+
 <br>
 サブネットのプライベート化<br>
 作製したSpoke環境の仮想ネットワークを開き、VMが配置されたサブネットを押下する<br>
