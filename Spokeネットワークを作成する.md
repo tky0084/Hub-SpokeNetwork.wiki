@@ -70,24 +70,26 @@ Azure Portalで「仮想マシン」を検索し、「作成」を押下する
 作成時に入力したユーザ名とパスワードを入力して、接続する
 <img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/e0640044-79cc-4331-806d-c34023b17f5c" />
 
-自動的にBastionがデプロイされ、接続される
-<img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/b57e2bf7-ae31-495b-9558-2b56dd1976a2" />
+自動的にBastionがデプロイされ、接続される<br>
+<img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/b57e2bf7-ae31-495b-9558-2b56dd1976a2" /><br><br>
 
-問題点
-既定の設定では、仮想マシンから既定のブラウザにアクセスすことができてしまうため、セキュリティ上は脆弱である
-<img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/54884688-b80f-486f-a994-6fb53770d069" />
+問題点<br>
+既定の設定では、仮想マシンから既定のブラウザにアクセスすことができてしまうため、セキュリティ上は脆弱である<br>
+<img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/54884688-b80f-486f-a994-6fb53770d069" /><br><br>
 
 Hub環境との接続
 作製したSpoke環境の仮想ネットワークを開き、「ピアリング」→「追加」を押下する
-<img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/de79cd1e-036a-46a6-ad25-9dce658cbca1" />
+<img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/de79cd1e-036a-46a6-ad25-9dce658cbca1" /><br><br>
 
-リモート仮想ネットワークの概要を以下の通り入力する
+リモート仮想ネットワークの概要を以下の通り入力する<br>
+※　相手先(Hub環境側)から見た設定です。
 | 項目 | 入力方法 |
 | -- | -- |
 | ピアリング リンクの名前 | ピアリング名<br>例：peer-hub-prod-toSpoke1-01 |
 | サブスクリプション | 相手先(Hub環境)のサブスクリプション |
 | 仮想ネットワーク | 相手先(Hub環境)の仮想ネットワーク名 |
 
+<br>
 リモート仮想ネットワーク ピアリングの設定を以下の通りとする
 | 項目 | 入力方法 |
 | -- | -- |
@@ -96,9 +98,26 @@ Hub環境との接続
 | 'vnet-hub-prod-network-01' 内のゲートウェイまたはルート サーバーに 'vnet-Spoke1-prod-network-01' へのトラフィックの転送を許可する | × |
 | 'vnet-Spoke1-prod-network-01' のリモート ゲートウェイまたはルート サーバーを使用するために 'vnet-hub-prod-network-01' を有効にする | × |
 
-サブネットのプライベート化
-作製したSpoke環境の仮想ネットワークを開き、VMが配置されたサブネットを押下する
-<img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/3318b321-5870-4acf-bb8c-d93c2a92e38b" />
+<br>
+ローカル仮想ネットワークの概要<br>
+※　Spoke環境から見た設定です
+| 項目 | 入力方法 |
+| -- | -- |
+| ピアリング リンクの名前 | ピアリング名<br>例：peer-Spoke1-prod-toHub-01 |
+
+<br>
+ローカル仮想ネットワーク ピアリングの設定
+| 項目 | 入力方法 |
+| -- | -- |
+| 'vnet-Spoke1-prod-network-01' に 'vnet-hub-prod-network-01' へのアクセスを許可する | 〇 |
+| 'vnet-hub-prod-network-01' からのトラフィック転送の受信を 'vnet-Spoke1-prod-network-01' に許可する | × |
+| 'vnet-Spoke1-prod-network-01' 内のゲートウェイまたはルート サーバーに 'vnet-hub-prod-network-01' へのトラフィックの転送を許可する | × |
+| 'vnet-hub-prod-network-01' のリモート ゲートウェイまたはルート サーバーを使用するために 'vnet-Spoke1-prod-network-01' を有効にする | × |
+
+<br>
+サブネットのプライベート化<br>
+作製したSpoke環境の仮想ネットワークを開き、VMが配置されたサブネットを押下する<br>
+<img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/3318b321-5870-4acf-bb8c-d93c2a92e38b" /><br><br>
 
 プライベート サブネットを有効にする にチェックを入れて保存する
 <img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/d302710f-9daf-4c0c-8d65-7dc2f0830b3b" />
@@ -108,19 +127,19 @@ Hub環境との接続
 
 ## 作製したリソース一覧を開く
 Azure Portalの左上のハンバーガーメニューから、リソースグループを押下する
-<img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/226f8999-97a4-44b9-a5d6-adc3e3b92eb9" />
+<img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/226f8999-97a4-44b9-a5d6-adc3e3b92eb9" /><br><br>
 
 作製したリソースグループが存在するサブスクリプションをフィルターする
-<img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/444d72ca-64c7-46f8-ada7-cb868f291f68" />
+<img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/444d72ca-64c7-46f8-ada7-cb868f291f68" /><br><br>
 
 作製したリソースグループが一覧表示されます。
 ※　「NetworkWatcherRG」はサブスクリプション内に仮想ネットワークが作成されると、必ず自動で作成されます。
-<img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/13ceb4c8-c4a5-40dc-a210-0a21eef0167e" />
+<img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/13ceb4c8-c4a5-40dc-a210-0a21eef0167e" /><br><br>
 
 Hubのリソースグループに作成されたリソースです。
-<img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/cdd477ec-13d7-4670-bfc9-5f6d531dd212" />
+<img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/cdd477ec-13d7-4670-bfc9-5f6d531dd212" /><br><br>
 
 Spokeのリソースグループに作成されたリソースです。
-<img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/1eed163d-20ba-4c4a-8837-ff97a6a9bb74" />
+<img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/1eed163d-20ba-4c4a-8837-ff97a6a9bb74" /><br><br>
 
 
