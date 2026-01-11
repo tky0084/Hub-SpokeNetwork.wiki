@@ -68,6 +68,7 @@ Azure Portalで、「Firewalls」と検索する
 | 仮想ネットワーク | Hubのネットワーク |
 | パブリック IP アドレス | 新規作成し、パブリックIPアドレス名を入力する|
 | Firewall Management NIC | チェックを外す |<br>
+
 <img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/183a3e39-f58d-4820-8527-bbc744331689" /><br><br>
 
 確認及び作成で作成する
