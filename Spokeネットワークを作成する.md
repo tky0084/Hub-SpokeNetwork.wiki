@@ -104,6 +104,7 @@ Hub環境との接続
 <br>
 ローカル仮想ネットワークの概要<br>
 ※　Spoke環境から見た設定です
+
 | 項目 | 入力方法 |
 | -- | -- |
 | ピアリング リンクの名前 | ピアリング名<br>例：peer-Spoke1-prod-toHub-01 |
@@ -185,8 +186,6 @@ Azure Portalで、「Firewalls」と検索する<br>
 
 プライベート サブネットを有効にする にチェックを入れて保存する
 <img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/d302710f-9daf-4c0c-8d65-7dc2f0830b3b" />
-
-
 
 
 ## 作製したリソース一覧を開く
