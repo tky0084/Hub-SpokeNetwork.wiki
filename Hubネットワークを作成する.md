@@ -1,9 +1,13 @@
 ## Hub環境用のリソースグループの作成
+<details><summary>詳細を見る</summary><div>
+
 Azure Portalから「リソース グループ」と検索し、「作成」を押下する<br>
 <img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/0df90f7d-fd46-4b96-b001-b76bd2fbdab0" /><br><br>
 
 サブスクリプション名、リソースグループ名、作成するリージョンを入力して、作成する<br>
 <img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/74c2206a-fd2f-4fa3-a590-f3e4d640bc5f" /><br><br>
+
+</div></details>
 
 ***
 ## 仮想ネットワークの作製<br>
