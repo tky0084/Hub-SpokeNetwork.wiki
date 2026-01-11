@@ -82,7 +82,7 @@ Hub環境との接続
 <img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/de79cd1e-036a-46a6-ad25-9dce658cbca1" /><br><br>
 
 リモート仮想ネットワークの概要を以下の通り入力する<br>
-※　相手先(Hub環境側)から見た設定です。
+※　相手先(Hub環境側)から見た設定です。<br>
 | 項目 | 入力方法 |
 | -- | -- |
 | ピアリング リンクの名前 | ピアリング名<br>例：peer-hub-prod-toSpoke1-01 |
