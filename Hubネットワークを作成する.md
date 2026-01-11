@@ -1,11 +1,11 @@
-Hub環境用のリソースグループの作成
+## Hub環境用のリソースグループの作成
 Azure Portalから「リソース グループ」と検索し、「作成」を押下する<br>
 <img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/0df90f7d-fd46-4b96-b001-b76bd2fbdab0" /><br><br>
 
 サブスクリプション名、リソースグループ名、作成するリージョンを入力して、作成する<br>
 <img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/74c2206a-fd2f-4fa3-a590-f3e4d640bc5f" /><br><br>
 
-仮想ネットワークの作製<br>
+## 仮想ネットワークの作製<br>
 Azure Portalから、「仮想ネットワーク」を検索し、作成を押下する<br>
 <img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/5a7f87d9-8ca9-40b1-8b81-3e5bb1dde679" /><br><br>
 
@@ -28,19 +28,20 @@ IPアドレスタブにて、作成する仮想ネットワークのIP範囲を�
 ※　AzureFirewallはデプロイに時間がかかるため、別タブでAzure Portalを開いて作業をするといいでしょう。<br>
 <img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/2b63d43d-d2dd-443a-9595-b3fadd2b8acd" /><br><br>
 
-デプロイが完了すると、このような画面が出てきます
+デプロイが完了すると、このような画面が出てきます<br>
 <img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/d238edf9-85b1-4496-b052-c45790cbd73b" /><br><br>
 
 
 ***
 Spokeネットワーク作成<br>
-Spoke環境用のリソースグループの作成<br>
+## Spoke環境用のリソースグループの作成<br>
 Azure Portalから「リソース グループ」と検索し、「作成」を押下する<br>
 <img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/0df90f7d-fd46-4b96-b001-b76bd2fbdab0" /><br><br>
 
 サブスクリプション名、リソースグループ名、作成するリージョンを入力して、作成する<br>
 <img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/5d1a16a0-b7e0-43a3-a563-2afa3b9edb3c" /><br><br>
-仮想ネットワークの作製
+
+## 仮想ネットワークの作製
 Azure Portalから、「仮想ネットワーク」を検索し、作成を押下する
 <img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/5a7f87d9-8ca9-40b1-8b81-3e5bb1dde679" />
 
@@ -56,6 +57,8 @@ IPアドレスタブにて、作成する仮想ネットワークのIP範囲を�
 このように、デプロイ進行中の画面が作成される。<br>
 <img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/b88ec8b8-2e56-4269-b617-9ed063771794" /><br><br>
 
+デプロイが完了すると、このような画面が出てきます<br>
+<img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/c257275a-5b0a-42ba-8e20-36783b06d7cd" /><br><br>
 
 
 
