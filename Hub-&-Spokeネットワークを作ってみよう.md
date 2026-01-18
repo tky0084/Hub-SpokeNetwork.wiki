@@ -1,4 +1,3 @@
+[Hubネットワークを作成する](https://github.com/tky0084/Hub-SpokeNetwork/wiki/Hub%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E3%82%92%E4%BD%9C%E6%88%90%E3%81%99%E3%82%8B)<br><br>
 
-https://github.com/tky0084/Hub-SpokeNetwork/wiki/Hub%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E3%82%92%E4%BD%9C%E6%88%90%E3%81%99%E3%82%8B
-
-https://github.com/tky0084/Hub-SpokeNetwork/wiki/Spoke%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E3%82%92%E4%BD%9C%E6%88%90%E3%81%99%E3%82%8B
+[Spokeネットワークを作成する](https://github.com/tky0084/Hub-SpokeNetwork/wiki/Spoke%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E3%82%92%E4%BD%9C%E6%88%90%E3%81%99%E3%82%8B)
