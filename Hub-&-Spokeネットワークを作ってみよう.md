@@ -1,5 +1,5 @@
 Azure環境で、Hub & Spokeのネットワークを作成してみましょう。<br>
-Spoke環境は繰り返すことでいくつもSpoke環境を作成することができます。<br>
+Spoke環境は手順を繰り返すことでいくつもSpoke環境を作成することができます。<br>
 Spoke環境のデフォルトルールは、Hub環境のAzureFirewallをネクストホップとします。<br><br>
 
 ***
