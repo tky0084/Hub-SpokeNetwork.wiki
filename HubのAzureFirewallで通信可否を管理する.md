@@ -1,6 +1,10 @@
-Azure環境で、Hub & Spokeのネットワークを作成してみましょう。<br>
-Spoke環境は手順を繰り返すことでいくつもSpoke環境を作成することができます。<br>
-Spoke環境のデフォルトルールは、Hub環境のAzureFirewallをネクストホップとします。<br><br>
+Azure環境で、Hub & Spokeのネットワークを作成してみましょう。
+
+Spoke環境は手順を繰り返すことでいくつもSpoke環境を作成することができます。
+
+Spoke環境のデフォルトルールは、Hub環境のAzureFirewallをネクストホップとします。
+
+また、Azure Firewallの診断設定を施すことで、通信ログを確認することができます。
 
 <img width="850" height="450" alt="HubSpokeex1" src="https://github.com/user-attachments/assets/b0a31dea-0481-4b2e-b31c-1b760e02b7c0" />
 
