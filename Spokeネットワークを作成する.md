@@ -209,3 +209,6 @@ Azure Portalで、「Firewalls」と検索する<br>
 <img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/e7e4fcc7-b5f4-41f5-ac62-65d1e509709d" />
 
 </div></details>
+
+## 次の手順へ
+- [AzureFirewallのルール許可の通信ログ](https://github.com/tky0084/Hub-SpokeNetwork/wiki/AzureFirewall%E3%81%AE%E3%83%AB%E3%83%BC%E3%83%AB%E8%A8%B1%E5%8F%AF%E3%81%AE%E9%80%9A%E4%BF%A1%E3%83%AD%E3%82%B0)
