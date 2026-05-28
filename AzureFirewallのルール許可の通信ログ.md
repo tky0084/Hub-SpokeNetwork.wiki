@@ -62,7 +62,7 @@ Azure portalでAzureFirewallを検索し、作成したAzureFirewallを選択す
 
 クエリを開く画面が出てくるので、「AzureDiagnostics」と入力して実行する
 
-<img width="960" height="669" alt="スクリーンショット 2026-05-19 090521" src="https://github.com/user-attachments/assets/439fb5d0-6d10-4b76-bdf7-87cc1a7bf8a5" />
+<img width="960" height="516" alt="スクリーンショット 2026-05-19 090521" src="https://github.com/user-attachments/assets/439fb5d0-6d10-4b76-bdf7-87cc1a7bf8a5" />
 
 <br><br>
 
