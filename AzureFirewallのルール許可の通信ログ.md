@@ -42,7 +42,7 @@ Azure portalでAzureFirewallを検索し、作成したAzureFirewallを選択す
 
 診断設定の名前を指定し、All logsにチェックを入れ、Log Analytics ワークスペースへの送信で作成したLAWを指定して保存する
 
-<img width="960" height="516" alt="image" src="https://github.com/user-attachments/assets/bae45c6b-11ab-4834-9955-ea88f4e64e68" />
+<img width="960" height="816" alt="image" src="https://github.com/user-attachments/assets/bae45c6b-11ab-4834-9955-ea88f4e64e68" />
 
 <br><br>
 
